@@ -1,0 +1,36 @@
+*{
+  background-image: url(./pic.jpg);
+  background-position: center;
+  background-attachment: fixed;
+  background-size: auto;
+  
+  background-color: darkcyan;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+color: rgb(rgb(22, 112, 172), green, blue);
+font-size: large;
+background-position-y: center ;
+}
+h2{
+    align-self: center;
+    text-decoration: double;
+    
+}
+#ya{
+    color: chartreuse;
+}
+a{
+    color: black;
+}
+a:visited{
+    color: brown;
+}
+a:hover{
+    color: darkgreen;
+}
+h1{
+    font-size: 80px;
+    
+}
+a{
+    color: darkmagenta;
+}
